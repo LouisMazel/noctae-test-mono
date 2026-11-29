@@ -17,7 +17,7 @@
     "access": "public"
   },
   "scripts": {
-    "prepublishOnly": "node ../../scripts/gate.mjs"
+    "prepack": "node ../../scripts/gate.mjs"
   },
   "dependencies": {
     "@mazel/noctae-test-core": "workspace:^"
