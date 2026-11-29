@@ -14,6 +14,6 @@
     "change": "git pull -q && node scripts/change.mjs && git commit -qam \"feat: change the test packages\" && git push -q && git log --oneline -1"
   },
   "devDependencies": {
-    "relizy": "2.5.0-beta.2"
+    "relizy": "2.5.0-beta.3"
   }
 }

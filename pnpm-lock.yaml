@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       relizy:
-        specifier: 2.5.0-beta.2
-        version: 2.5.0-beta.2
+        specifier: 2.5.0-beta.3
+        version: 2.5.0-beta.3
 
   packages/cli:
     dependencies:
@@ -383,8 +383,8 @@ packages:
   '@oxc-project/types@0.157.0':
     resolution: {integrity: sha512-95iTox1qdt6WGWce3xwNOVayByOfLaYAq+qGPpub6NWbBh9sv0GG3+zyfh9ZBCO/jVu5A0EWI+qQI7g6fevjxg==}
 
-  '@relizy/core@2.6.0-beta.1':
-    resolution: {integrity: sha512-I32KV8F+9VVtd+aTcZHcEkiUXBpiNmRCsLLfRxow5oNPAye2k+BdZUhH5+XZ2m4jxuzEqnCM/wOuFF6RkoLuTQ==}
+  '@relizy/core@2.6.0-beta.2':
+    resolution: {integrity: sha512-QqLqX9wSxijPDyjJUrmwST8Dojh5yOUZ7UJKoEVnu1fFDiKtvlC06WdQAyoFQ3RkMHI/7TiM2WZIM9wzFhiYrQ==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.12.1}
 
   '@types/debug@4.1.13':
@@ -706,8 +706,8 @@ packages:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
 
-  relizy@2.5.0-beta.2:
-    resolution: {integrity: sha512-wjO/iAzzlqfRLYQeboT6xHL7rVUz4QR1JDMnnjCKp9SBwIGw/fDxY1zqodZKrpqeAUViF93YAuQVQcOMZdA2Ow==}
+  relizy@2.5.0-beta.3:
+    resolution: {integrity: sha512-bZGR28/VU2eJWRpGZ9LR9chfgc79bvyVvqacbs18cQnt3zP1T9pqOTPvw3OSbWPECbj5641Ghh1DI5/JcYVUrA==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.12.1}
     hasBin: true
     peerDependencies:
@@ -874,7 +874,7 @@ snapshots:
 
   '@oxc-project/types@0.157.0': {}
 
-  '@relizy/core@2.6.0-beta.1':
+  '@relizy/core@2.6.0-beta.2':
     dependencies:
       '@maz-ui/node': 5.7.0
       '@maz-ui/utils': 5.8.1
@@ -1389,12 +1389,12 @@ snapshots:
 
   readdirp@5.1.1: {}
 
-  relizy@2.5.0-beta.2:
+  relizy@2.5.0-beta.3:
     dependencies:
       '@clack/prompts': 1.9.0
       '@maz-ui/node': 5.7.0
       '@maz-ui/utils': 5.8.1
-      '@relizy/core': 2.6.0-beta.1
+      '@relizy/core': 2.6.0-beta.2
       c12: 3.3.4(magicast@0.5.5)
       commander: 15.1.0
       defu: 6.1.7
