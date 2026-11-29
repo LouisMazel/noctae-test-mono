@@ -1,0 +1,25 @@
+{
+  "name": "@mazel/noctae-test-utils",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Package de test de Noctae, à supprimer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LouisMazel/noctae-test-mono.git",
+    "directory": "packages/utils"
+  },
+  "exports": "./index.js",
+  "files": [
+    "index.js"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "prepublishOnly": "node ../../scripts/gate.mjs"
+  },
+  "dependencies": {
+    "@mazel/noctae-test-core": "workspace:^"
+  }
+}

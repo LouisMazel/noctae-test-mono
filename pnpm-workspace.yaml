@@ -1,0 +1,6 @@
+packages:
+  - packages/*
+minimumReleaseAgeExclude:
+  - relizy
+  - '@relizy/core'
+  - '@maz-ui/*'

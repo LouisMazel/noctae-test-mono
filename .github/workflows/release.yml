@@ -1,0 +1,25 @@
+name: Release
+
+on:
+  workflow_dispatch:
+
+concurrency: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      id-token: write
+      statuses: write
+    env:
+      FAIL_PUBLISH: ${{ vars.FAIL_PUBLISH }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - id: release
+        uses: relizy/action@v2

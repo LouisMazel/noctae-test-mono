@@ -1,0 +1,19 @@
+{
+  "name": "@mazel/noctae-test-core",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Package de test de Noctae, à supprimer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LouisMazel/noctae-test-mono.git",
+    "directory": "packages/core"
+  },
+  "exports": "./index.js",
+  "files": [
+    "index.js"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
