@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.3.0-e2e.3...v0.3.0-z.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.3.0-e2e.3...v0.3.0-z.0)
+
+### 🚀 Enhancements
+
+- Change the test packages ([dfd2b01](https://github.com/LouisMazel/noctae-test-mono/commit/dfd2b01))
+- Change the test packages ([d5d166a](https://github.com/LouisMazel/noctae-test-mono/commit/d5d166a))
+- Change the test packages ([0e83f6f](https://github.com/LouisMazel/noctae-test-mono/commit/0e83f6f))
+- Change the test packages ([f77b67b](https://github.com/LouisMazel/noctae-test-mono/commit/f77b67b))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
 ## v0.3.0-e2e.2...v0.3.0-e2e.3
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.3.0-e2e.2...v0.3.0-e2e.3)
