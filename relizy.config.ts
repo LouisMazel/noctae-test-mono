@@ -17,7 +17,7 @@ export default defineConfig({
   },
   ai: {
     changelog: {
-      enabled: true,
+      enabled: false,
     },
   },
 })
