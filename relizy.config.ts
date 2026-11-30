@@ -11,6 +11,6 @@ export default defineConfig({
     access: 'public',
   },
   changelog: {
-    groupByPr: true,
+    groupByPr: false,
   },
 })
