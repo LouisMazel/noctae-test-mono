@@ -12,7 +12,7 @@ export default defineConfig({
     staged: true,
   },
   changelog: {
-    groupByPr: false,
+    groupByPr: true,
     rootChangelog: true,
   },
 })
