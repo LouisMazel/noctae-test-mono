@@ -10,4 +10,7 @@ export default defineConfig({
   publish: {
     access: 'public',
   },
+  changelog: {
+    groupByPr: true,
+  },
 })
