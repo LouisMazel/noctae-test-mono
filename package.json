@@ -1,7 +1,7 @@
 {
   "name": "noctae-test-mono",
   "type": "module",
-  "version": "0.3.0-e2e.1",
+  "version": "0.3.0-e2e.2",
   "private": true,
   "packageManager": "pnpm@12.23.0",
   "repository": {
