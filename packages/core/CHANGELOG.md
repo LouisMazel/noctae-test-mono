@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.2.0...v0.3.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.2.0...v0.3.0)
+
+### 🚀 Enhancements
+
+- Ajoute deux parties ([#1](https://github.com/LouisMazel/noctae-test-mono/pull/1))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
 ## v0.0.0...v0.2.0
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/3cfd596a94a6c87cc13e9a950806042e31431a39...v0.2.0)

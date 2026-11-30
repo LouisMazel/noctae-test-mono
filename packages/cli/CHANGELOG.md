@@ -1,5 +1,12 @@
 # Changelog
 
+## @mazel/noctae-test-cli@0.2.0...@mazel/noctae-test-cli@0.2.1
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/@mazel/noctae-test-cli@0.2.0...@mazel/noctae-test-cli@0.2.1)
+
+No relevant changes for this release
+
+
 ## @mazel/noctae-test-cli@0.0.0...@mazel/noctae-test-cli@0.2.0
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/3cfd596a94a6c87cc13e9a950806042e31431a39...@mazel/noctae-test-cli@0.2.0)
