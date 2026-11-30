@@ -13,5 +13,6 @@ export default defineConfig({
   },
   changelog: {
     groupByPr: false,
+    rootChangelog: false,
   },
 })
