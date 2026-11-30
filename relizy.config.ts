@@ -9,15 +9,10 @@ export default defineConfig({
   },
   publish: {
     access: 'public',
-    staged: true,
+    registry: 'http://localhost:4899/',
   },
   changelog: {
     groupByPr: true,
     rootChangelog: true,
-  },
-  ai: {
-    changelog: {
-      enabled: false,
-    },
   },
 })
