@@ -15,4 +15,9 @@ export default defineConfig({
     groupByPr: true,
     rootChangelog: true,
   },
+  ai: {
+    changelog: {
+      enabled: true,
+    },
+  },
 })
