@@ -1,0 +1,44 @@
+# Changelog
+
+**Multiple Packages Updated** - 2026-11-30
+
+## @mazel/noctae-test-cli@0.0.0...@mazel/noctae-test-cli@0.2.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/3cfd596a94a6c87cc13e9a950806042e31431a39...@mazel/noctae-test-cli@0.2.0)
+
+### 🚀 Enhancements
+
+- First feature of the test packages ([d165ee5](https://github.com/LouisMazel/noctae-test-mono/commit/d165ee5))
+
+### 🏡 Chore
+
+- Initial commit ([3cfd596](https://github.com/LouisMazel/noctae-test-mono/commit/3cfd596))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
+## v0.0.0...v0.2.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/3cfd596a94a6c87cc13e9a950806042e31431a39...v0.2.0)
+
+### 🚀 Enhancements
+
+- First feature of the test packages ([d165ee5](https://github.com/LouisMazel/noctae-test-mono/commit/d165ee5))
+
+### 🏡 Chore
+
+- Add the scripts of the tests ([d784dcc](https://github.com/LouisMazel/noctae-test-mono/commit/d784dcc))
+- Use relizy 2.5.0-beta.3 ([890f2eb](https://github.com/LouisMazel/noctae-test-mono/commit/890f2eb))
+- Update relizy config (changelog.groupByPr) ([77df8d8](https://github.com/LouisMazel/noctae-test-mono/commit/77df8d8))
+- Update relizy config (changelog.groupByPr) ([ae96d28](https://github.com/LouisMazel/noctae-test-mono/commit/ae96d28))
+- Update relizy config (publish.staged) ([271b57f](https://github.com/LouisMazel/noctae-test-mono/commit/271b57f))
+- Update relizy config (changelog.rootChangelog) ([1901bcc](https://github.com/LouisMazel/noctae-test-mono/commit/1901bcc))
+- Update relizy config (changelog.rootChangelog) ([a523cc4](https://github.com/LouisMazel/noctae-test-mono/commit/a523cc4))
+- Update relizy config (changelog.rootChangelog) ([0e31d6a](https://github.com/LouisMazel/noctae-test-mono/commit/0e31d6a))
+- Update relizy config (changelog.rootChangelog) ([f32b7cb](https://github.com/LouisMazel/noctae-test-mono/commit/f32b7cb))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))

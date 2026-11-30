@@ -1,7 +1,7 @@
 {
   "name": "@mazel/noctae-test-utils",
   "type": "module",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Package de test de Noctae, à supprimer",
   "license": "MIT",
   "repository": {

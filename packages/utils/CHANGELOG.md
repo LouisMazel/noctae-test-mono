@@ -1,0 +1,13 @@
+# Changelog
+
+## v0.0.0...v0.2.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/3cfd596a94a6c87cc13e9a950806042e31431a39...v0.2.0)
+
+### 🏡 Chore
+
+- Add the scripts of the tests ([d784dcc](https://github.com/LouisMazel/noctae-test-mono/commit/d784dcc))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
