@@ -1,7 +1,7 @@
 {
   "name": "@mazel/noctae-test-core",
   "type": "module",
-  "version": "0.3.0-e2e.2",
+  "version": "0.3.0-e2e.3",
   "description": "Package de test de Noctae, à supprimer",
   "license": "MIT",
   "repository": {
