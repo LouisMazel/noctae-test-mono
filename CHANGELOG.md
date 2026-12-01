@@ -1,5 +1,20 @@
 # Changelog
 
+**Multiple Packages Updated** - 2026-12-01
+
+## @mazel/noctae-test-cli@0.2.1...@mazel/noctae-test-cli@0.2.2
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/@mazel/noctae-test-cli@0.2.1...@mazel/noctae-test-cli@0.2.2)
+
+### 🩹 Fixes
+
+- **noctae-test-cli:** Export loc ([effeb9d](https://github.com/LouisMazel/noctae-test-mono/commit/effeb9d))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
 **Multiple Packages Updated** - 2026-11-30
 
 ## @mazel/noctae-test-cli@0.2.0...@mazel/noctae-test-cli@0.2.1

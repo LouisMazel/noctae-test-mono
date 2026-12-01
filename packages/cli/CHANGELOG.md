@@ -1,5 +1,18 @@
 # Changelog
 
+## @mazel/noctae-test-cli@0.2.1...@mazel/noctae-test-cli@0.2.2
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/@mazel/noctae-test-cli@0.2.1...@mazel/noctae-test-cli@0.2.2)
+
+### 🩹 Fixes
+
+- **noctae-test-cli:** Export loc ([effeb9d](https://github.com/LouisMazel/noctae-test-mono/commit/effeb9d))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
 ## @mazel/noctae-test-cli@0.2.0...@mazel/noctae-test-cli@0.2.1
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/@mazel/noctae-test-cli@0.2.0...@mazel/noctae-test-cli@0.2.1)
