@@ -2,6 +2,36 @@
 
 **Multiple Packages Updated** - 2026-12-01
 
+## @mazel/noctae-test-cli@0.2.2...@mazel/noctae-test-cli@0.2.3
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/@mazel/noctae-test-cli@0.2.2...@mazel/noctae-test-cli@0.2.3)
+
+No relevant changes for this release
+
+
+## v0.3.0...v0.4.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.3.0...v0.4.0)
+
+### 🚀 Enhancements
+
+- Add one ([#3](https://github.com/LouisMazel/noctae-test-mono/pull/3))
+
+### 🏡 Chore
+
+- Use relizy 2.5.0-beta.10 without publishing ([267b610](https://github.com/LouisMazel/noctae-test-mono/commit/267b610))
+
+### 🤖 CI
+
+- Release at each push [skip ci] ([86d7f24](https://github.com/LouisMazel/noctae-test-mono/commit/86d7f24))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
+**Multiple Packages Updated** - 2026-12-01
+
 ## @mazel/noctae-test-cli@0.2.1...@mazel/noctae-test-cli@0.2.2
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/@mazel/noctae-test-cli@0.2.1...@mazel/noctae-test-cli@0.2.2)
