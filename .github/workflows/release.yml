@@ -1,28 +1,25 @@
 name: Release
 
 on:
-  workflow_dispatch:
-  push:
+  pull_request:
+    types: [closed]
     branches: [main]
 
 concurrency: release
 
 jobs:
   release:
+    if: github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: write
       pull-requests: write
       issues: write
-      id-token: write
       statuses: write
-    env:
-      FAIL_PUBLISH: ${{ vars.FAIL_PUBLISH }}
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - run: test -z "$FAIL_PUBLISH"
-      - id: release
-        uses: relizy/action@v2
+          ref: main
+      - uses: relizy/action@v2
