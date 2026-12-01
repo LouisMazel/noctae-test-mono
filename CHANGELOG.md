@@ -2,6 +2,38 @@
 
 **Multiple Packages Updated** - 2026-12-01
 
+## @mazel/noctae-test-cli@0.4.4...@mazel/noctae-test-cli@0.5.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/@mazel/noctae-test-cli@0.4.4...@mazel/noctae-test-cli@0.5.0)
+
+### 🚀 Enhancements
+
+- Change the test packages ([f092ae5](https://github.com/LouisMazel/noctae-test-mono/commit/f092ae5))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
+## v0.9.0...v0.10.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.9.0...v0.10.0)
+
+### 🚀 Enhancements
+
+- Change the test packages ([f092ae5](https://github.com/LouisMazel/noctae-test-mono/commit/f092ae5))
+
+### 🏡 Chore
+
+- Publish the packages [skip ci] ([dfe50fb](https://github.com/LouisMazel/noctae-test-mono/commit/dfe50fb))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
+**Multiple Packages Updated** - 2026-12-01
+
 ## @mazel/noctae-test-cli@0.4.3...@mazel/noctae-test-cli@0.4.4
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/@mazel/noctae-test-cli@0.4.3...@mazel/noctae-test-cli@0.4.4)
