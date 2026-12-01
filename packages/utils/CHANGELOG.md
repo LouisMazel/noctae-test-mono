@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.8.0...v0.9.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.8.0...v0.9.0)
+
+### 🚀 Enhancements
+
+- **noctae-test-utils:** Add b ([c3e3d5b](https://github.com/LouisMazel/noctae-test-mono/commit/c3e3d5b))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
 ## v0.8.0...v0.9.0-beta.0
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.8.0...v0.9.0-beta.0)
