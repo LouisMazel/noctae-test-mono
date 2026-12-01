@@ -9,9 +9,11 @@ export default defineConfig({
     ],
   },
   release: {
-    publish: false,
     social: false,
     report: { status: 'auto' },
+  },
+  publish: {
+    access: 'public',
   },
   changelog: {
     groupByPr: true,
