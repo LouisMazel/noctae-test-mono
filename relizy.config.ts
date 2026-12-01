@@ -14,6 +14,7 @@ export default defineConfig({
   },
   publish: {
     access: 'public',
+    staged: true,
   },
   changelog: {
     groupByPr: true,
