@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs'
 import { defineConfig } from 'relizy'
 
 export default defineConfig({
@@ -7,17 +8,20 @@ export default defineConfig({
       { name: 'tools', title: 'Outils', versionMode: 'independent', packages: ['packages/cli'] },
     ],
   },
-  publish: {
-    access: 'public',
-    staged: true,
+  release: {
+    publish: false,
+    social: false,
+    report: { status: 'auto' },
   },
   changelog: {
     groupByPr: true,
     rootChangelog: true,
   },
-  ai: {
-    changelog: {
-      enabled: false,
+  hooks: {
+    'before:provider-release': () => {
+      if (existsSync('/tmp/noctae-fail-forge')) {
+        throw new Error('forge en panne')
+      }
     },
   },
 })
