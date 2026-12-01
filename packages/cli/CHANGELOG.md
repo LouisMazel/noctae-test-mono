@@ -1,5 +1,18 @@
 # Changelog
 
+## @mazel/noctae-test-cli@0.5.0...@mazel/noctae-test-cli@0.6.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/@mazel/noctae-test-cli@0.5.0...@mazel/noctae-test-cli@0.6.0)
+
+### 🚀 Enhancements
+
+- Change the test packages ([e5fbd3a](https://github.com/LouisMazel/noctae-test-mono/commit/e5fbd3a))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
 ## @mazel/noctae-test-cli@0.4.4...@mazel/noctae-test-cli@0.5.0
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/@mazel/noctae-test-cli@0.4.4...@mazel/noctae-test-cli@0.5.0)
