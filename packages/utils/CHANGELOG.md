@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.7.0...v0.8.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.7.0...v0.8.0)
+
+### 🚀 Enhancements
+
+- **noctae-test-utils:** Add z ([87a114b](https://github.com/LouisMazel/noctae-test-mono/commit/87a114b))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
 ## v0.6.0...v0.7.0
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.6.0...v0.7.0)
