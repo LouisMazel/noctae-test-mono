@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.4.0...v0.5.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.4.0...v0.5.0)
+
+No relevant changes for this release
+
+
 ## v0.3.0...v0.4.0
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.3.0...v0.4.0)
