@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.6.0...v0.7.0
+
+[compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.6.0...v0.7.0)
+
+### 🚀 Enhancements
+
+- Add cl ([ed4a244](https://github.com/LouisMazel/noctae-test-mono/commit/ed4a244))
+
+### ❤️ Contributors
+
+- LouisMazel ([@LouisMazel](https://github.com/LouisMazel))
+
+
 ## v0.4.0...v0.5.0
 
 [compare changes](https://github.com/LouisMazel/noctae-test-mono/compare/v0.4.0...v0.5.0)
