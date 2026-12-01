@@ -1,2 +1,3 @@
 export * from '@mazel/noctae-test-core'
 export const utils = 'utils'
+export const z = 1
